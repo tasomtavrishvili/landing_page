@@ -1,0 +1,28 @@
+@import url(./variables.css);
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font);
+}
+main {
+  div.dark_purple {
+    background-image: url(./images/dark.png);
+    height: 730px;
+    .heading {
+      display: flex;
+      justify-content: space-between;
+      padding: 0 165px;
+      h1 {
+        color: var(--font-color);
+        text-decoration: underline;
+      }
+    }
+  }
+
+  div.light_purple {
+    background-image: url(./images/light.png);
+    height: 730px;
+  }
+}
